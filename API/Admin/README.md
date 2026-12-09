@@ -12,3 +12,5 @@
 - [2fa_manager](https://github.com/TAM-WD/360/blob/main/API/Admin/2fa_manager.py) - включение и выключения 2fa пользователей организации.
 - [groups permisson and members.py](https://github.com/TAM-WD/360/blob/main/API/Admin/groups%20permisson%20and%20members.py) - выгрузка информации по группам, их наполнению и доступом написания на эти группы
 - [group-sync.py](https://github.com/TAM-WD/360/blob/main/API/Admin/group-sync.py) - создание групп рассылок и контроль количества сотрудников в них, чтобы группы не превышали 10000 человек
+- [yandex360_audit_disk_v2.py](https://github.com/TAM-WD/360/blob/main/API/Admin/yandex360_audit_disk_v2.py) - сбор событий аудит-лога Диска Яндекс 360 с постраничной загрузкой и сохранением позиции сбора.
+- [yandex360_audit_mail_v2.py](https://github.com/TAM-WD/360/blob/main/API/Admin/yandex360_audit_mail_v2.py) - сбор событий аудит-лога Почты Яндекс 360 с постраничной загрузкой и сохранением позиции сбора.
