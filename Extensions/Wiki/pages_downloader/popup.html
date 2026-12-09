@@ -92,36 +92,6 @@
       box-shadow: none;
     }
     
-    .download-buttons {
-      display: none;
-    }
-    
-    .download-buttons.visible {
-      display: block;
-    }
-    
-    #downloadPages {
-      background: linear-gradient(135deg, #63b3ed 0%, #4299e1 100%);
-      box-shadow: 0 4px 12px rgba(99, 179, 237, 0.3);
-    }
-    
-    #downloadPages:hover {
-      box-shadow: 0 6px 16px rgba(99, 179, 237, 0.4);
-    }
-    
-    #downloadFailed {
-      background: linear-gradient(135deg, #90cdf4 0%, #63b3ed 100%);
-      box-shadow: 0 4px 12px rgba(144, 205, 244, 0.3);
-    }
-    
-    #downloadFailed:hover {
-      box-shadow: 0 6px 16px rgba(144, 205, 244, 0.4);
-    }
-    
-    #downloadFailed:disabled {
-      background: linear-gradient(135deg, #e2e8f0 0%, #cbd5e0 100%);
-    }
-    
     #status {
       margin-top: 16px;
       padding: 14px;
@@ -133,19 +103,19 @@
     
     .info { 
       background: #ebf8ff;
-      border-left-color: #4299e1;
+      border-left: 4px solid #4299e1;
       color: #2c5282;
     }
     
     .success { 
       background: #e6fffa;
-      border-left-color: #38b2ac;
+      border-left: 4px solid #38b2ac;
       color: #234e52;
     }
     
     .error { 
       background: #fff5f5;
-      border-left-color: #f56565;
+      border-left: 4px solid #f56565;
       color: #742a2a;
     }
     
@@ -201,15 +171,6 @@
     <button id="startBackup">
       <span class="icon">🚀</span> Начать выгрузку
     </button>
-    
-    <div class="download-buttons" id="downloadButtons">
-      <button id="downloadPages">
-        <span class="icon">✅</span> Список выгруженных страниц
-      </button>
-      <button id="downloadFailed">
-        <span class="icon">⚠️</span> Список страниц с ошибками
-      </button>
-    </div>
     
     <div class="progress" style="display:none;">
       <div id="progressBar">

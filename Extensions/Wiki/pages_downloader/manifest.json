@@ -1,14 +1,17 @@
 {
   "manifest_version": 3,
   "name": "Wiki Downloader",
-  "version": "1.0",
+  "version": "1.0.1",
   "description": "Выгрузка страниц Wiki",
   "permissions": [
     "activeTab",
     "storage",
+	"unlimitedStorage",
     "downloads",
     "tabs",
-    "notifications"
+    "notifications",
+    "scripting",
+	"offscreen"
   ],
   "host_permissions": [
     "https://wiki.yandex.ru/*"
@@ -17,12 +20,6 @@
     "default_popup": "popup.html",
     "default_title": "Wiki Downloader"
   },
-  "content_scripts": [
-    {
-      "matches": ["https://wiki.yandex.ru/*"],
-      "js": ["content.js"]
-    }
-  ],
   "background": {
     "service_worker": "background.js"
   }
