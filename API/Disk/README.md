@@ -31,4 +31,4 @@
 - [external_share_scanner.py](https://github.com/TAM-WD/360/blob/main/API/Disk/external_share_scanner.py) - получение публичных ссылок пользователей, расшаренных вовне
 - [compare_shared_disks.py](https://github.com/TAM-WD/360/blob/main/API/Disk/compare_shared_disks.py) - сравнение файловой структуры двух Общих Дисков
 - [MailCleaner-1.0.4-Windows-x64.zip](https://github.com/TAM-WD/360/blob/main/API/Disk/MailCleaner-1.0.4-Windows-x64.zip) - Windows приложение, которое позволяет централизованно находить и удалять письма из почтовых ящиков сотрудников
-- [yandex_disk_unpublish](https://github.com/TAM-WD/360/tree/main/API/Disk/yandex_disk_unpublish) - закрытие публичных ресурсов сотрудника по списку
+- [yandex_disk_unpublish](https://github.com/TAM-WD/360/tree/main/API/Disk/yandex_disk_unpublish) - закрытие всех публичных ресурсов сотрудников по списку
