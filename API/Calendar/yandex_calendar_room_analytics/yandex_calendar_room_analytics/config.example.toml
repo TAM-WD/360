@@ -1,0 +1,42 @@
+# Начало включается, конец НЕ включается. Даты без времени = 00:00.
+start = "2026-10-05"
+end = "2026-10-10"
+timezone = "Europe/Moscow"
+org_id = "REPLACE_ORG_ID"
+# all = полный каталог организации; selected = список [[rooms]] или --room.
+room_selection = "all"
+
+work_start = "09:00"
+work_end = "18:00"
+workdays = [0, 1, 2, 3, 4]  # Пн=0 ... Вс=6
+excluded_dates = []         # Например ["2026-11-04"], если нужны праздники
+extra_work_dates = []       # Рабочие выходные; имеют приоритет
+
+# В режиме all список комнат заполнять не нужно. Нужен directory:read_rooms.
+# Названия офисов читаются с directory:read_offices; без него будет предупреждение.
+# Пример ручного выбора — config.selected.example.toml.
+
+[collection]
+backend = "API_FULL" # API_FULL или API_NO_EMPLOYESS (именно такое написание)
+# API_FULL: необязательный приоритетный контекст доступа, НЕ фильтр организаторов.
+# API_NO_EMPLOYESS: UID и email обязательны; берите их у одного пользователя.
+rest_user_email = ""
+rest_user_uid = ""
+# API_FULL: пусто = все подходящие сотрудники, иначе выбранные email.
+# API_NO_EMPLOYESS: обязательно пустой список; сотрудники не запрашиваются.
+user_emails = []
+# Прямые чтения деталей и участников: не более этого числа известных доступов
+# на экземпляр. Полный поиск списков по event_ids имеет отдельную логику.
+detail_access_limit = 3
+requests_per_second = 4.0
+token_limit_per_hour = 1000
+timeout_seconds = 30
+attempts = 4
+query_chunk_days = 31
+page_size = 100
+include_dismissed = false
+include_disabled = false
+exclude_external_users = true
+# Только API_FULL: [] = подтверждённые домены через Directory read_domains.
+# Можно явно указать ["company.ru", "company.com"], чтобы не читать домены.
+organization_domains = []

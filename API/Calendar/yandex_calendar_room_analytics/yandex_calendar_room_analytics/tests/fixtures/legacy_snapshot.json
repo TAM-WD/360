@@ -1,0 +1,265 @@
+{
+  "schema_version": 1,
+  "mode": "demo",
+  "settings": {
+    "start": "2026-10-05T00:00:00+03:00",
+    "end": "2026-10-12T00:00:00+03:00",
+    "timezone": "Europe/Moscow",
+    "room_selection": "selected",
+    "rooms": [
+      {
+        "email": "room@example.com",
+        "name": "Орион · демонстрация",
+        "aliases": [],
+        "location_names": [],
+        "room_id": "",
+        "office_id": "",
+        "office_name": ""
+      }
+    ],
+    "work_start": "09:00:00",
+    "work_end": "18:00:00",
+    "workdays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "excluded_dates": [],
+    "extra_work_dates": [],
+    "analytics": {
+      "room_status_policy": "non_declined",
+      "exclude_transparent": true
+    }
+  },
+  "started_at": "2026-10-05T09:58:00+03:00",
+  "finished_at": "2026-10-05T10:00:00+03:00",
+  "duration_seconds": 120,
+  "http_requests": 0,
+  "coverage": {
+    "complete": true,
+    "scope": "demo",
+    "users_total": 3,
+    "users_ok": 3,
+    "users_failed": 0,
+    "calendars_found": 3,
+    "calendars_ok": 3,
+    "raw_resources": 10,
+    "unique_series": 9,
+    "relevant_series": 9,
+    "duplicate_series": 1,
+    "conflicting_series": 0,
+    "without_organizer_copy": 0
+  },
+  "issues": [],
+  "events": [
+    {
+      "uid": "design",
+      "recurrence_id": "2026-10-05T06:30:00+00:00",
+      "summary": "Обзор дизайна",
+      "start": "2026-10-05T09:30:00+03:00",
+      "end": "2026-10-05T11:30:00+03:00",
+      "all_day": false,
+      "organizer": "anna@example.com",
+      "rooms": {
+        "room@example.com": {
+          "match": "attendee",
+          "status": "ACCEPTED"
+        }
+      },
+      "people_invited": 3,
+      "people_expected": 3,
+      "people_accepted": 2,
+      "has_group_attendees": false,
+      "source_user": "anna@example.com",
+      "source_href": "https://caldav.yandex.ru/demo.ics",
+      "organizer_copy": true,
+      "copy_conflict": false
+    },
+    {
+      "uid": "weekly",
+      "recurrence_id": "2026-10-05T07:00:00+00:00",
+      "summary": "Планирование",
+      "start": "2026-10-05T10:00:00+03:00",
+      "end": "2026-10-05T10:30:00+03:00",
+      "all_day": false,
+      "organizer": "anna@example.com",
+      "rooms": {
+        "room@example.com": {
+          "match": "attendee",
+          "status": "ACCEPTED"
+        }
+      },
+      "people_invited": 3,
+      "people_expected": 3,
+      "people_accepted": 2,
+      "has_group_attendees": false,
+      "source_user": "anna@example.com",
+      "source_href": "https://caldav.yandex.ru/demo.ics",
+      "organizer_copy": true,
+      "copy_conflict": false
+    },
+    {
+      "uid": "weekly",
+      "recurrence_id": "2026-10-06T07:00:00+00:00",
+      "summary": "Планирование",
+      "start": "2026-10-06T10:00:00+03:00",
+      "end": "2026-10-06T10:30:00+03:00",
+      "all_day": false,
+      "organizer": "anna@example.com",
+      "rooms": {
+        "room@example.com": {
+          "match": "attendee",
+          "status": "ACCEPTED"
+        }
+      },
+      "people_invited": 3,
+      "people_expected": 3,
+      "people_accepted": 2,
+      "has_group_attendees": false,
+      "source_user": "anna@example.com",
+      "source_href": "https://caldav.yandex.ru/demo.ics",
+      "organizer_copy": true,
+      "copy_conflict": false
+    },
+    {
+      "uid": "sales",
+      "recurrence_id": "2026-10-06T11:00:00+00:00",
+      "summary": "План продаж",
+      "start": "2026-10-06T14:00:00+03:00",
+      "end": "2026-10-06T16:00:00+03:00",
+      "all_day": false,
+      "organizer": "boris@example.com",
+      "rooms": {
+        "room@example.com": {
+          "match": "attendee",
+          "status": "ACCEPTED"
+        }
+      },
+      "people_invited": 2,
+      "people_expected": 2,
+      "people_accepted": 1,
+      "has_group_attendees": false,
+      "source_user": "boris@example.com",
+      "source_href": "https://caldav.yandex.ru/demo.ics",
+      "organizer_copy": true,
+      "copy_conflict": false
+    },
+    {
+      "uid": "workshop",
+      "recurrence_id": "2026-10-07T06:00:00+00:00",
+      "summary": "Рабочая сессия",
+      "start": "2026-10-07T09:00:00+03:00",
+      "end": "2026-10-07T13:00:00+03:00",
+      "all_day": false,
+      "organizer": "anna@example.com",
+      "rooms": {
+        "room@example.com": {
+          "match": "attendee",
+          "status": "ACCEPTED"
+        }
+      },
+      "people_invited": 3,
+      "people_expected": 3,
+      "people_accepted": 2,
+      "has_group_attendees": false,
+      "source_user": "anna@example.com",
+      "source_href": "https://caldav.yandex.ru/demo.ics",
+      "organizer_copy": true,
+      "copy_conflict": false
+    },
+    {
+      "uid": "weekly",
+      "recurrence_id": "2026-10-08T07:00:00+00:00",
+      "summary": "Планирование",
+      "start": "2026-10-08T10:00:00+03:00",
+      "end": "2026-10-08T10:30:00+03:00",
+      "all_day": false,
+      "organizer": "anna@example.com",
+      "rooms": {
+        "room@example.com": {
+          "match": "attendee",
+          "status": "ACCEPTED"
+        }
+      },
+      "people_invited": 3,
+      "people_expected": 3,
+      "people_accepted": 2,
+      "has_group_attendees": false,
+      "source_user": "anna@example.com",
+      "source_href": "https://caldav.yandex.ru/demo.ics",
+      "organizer_copy": true,
+      "copy_conflict": false
+    },
+    {
+      "uid": "interview",
+      "recurrence_id": "2026-10-08T12:30:00+00:00",
+      "summary": "Собеседование",
+      "start": "2026-10-08T15:30:00+03:00",
+      "end": "2026-10-08T16:30:00+03:00",
+      "all_day": false,
+      "organizer": "anna@example.com",
+      "rooms": {
+        "room@example.com": {
+          "match": "attendee",
+          "status": "TENTATIVE"
+        }
+      },
+      "people_invited": 3,
+      "people_expected": 3,
+      "people_accepted": 2,
+      "has_group_attendees": false,
+      "source_user": "anna@example.com",
+      "source_href": "https://caldav.yandex.ru/demo.ics",
+      "organizer_copy": true,
+      "copy_conflict": false
+    },
+    {
+      "uid": "all-day",
+      "recurrence_id": "2026-10-08T21:00:00+00:00",
+      "summary": "Стратегическая сессия",
+      "start": "2026-10-09T00:00:00+03:00",
+      "end": "2026-10-10T00:00:00+03:00",
+      "all_day": true,
+      "organizer": "anna@example.com",
+      "rooms": {
+        "room@example.com": {
+          "match": "attendee",
+          "status": "ACCEPTED"
+        }
+      },
+      "people_invited": 3,
+      "people_expected": 3,
+      "people_accepted": 2,
+      "has_group_attendees": false,
+      "source_user": "anna@example.com",
+      "source_href": "https://caldav.yandex.ru/demo.ics",
+      "organizer_copy": true,
+      "copy_conflict": false
+    },
+    {
+      "uid": "weekend",
+      "recurrence_id": "2026-10-10T09:00:00+00:00",
+      "summary": "Встреча в выходной",
+      "start": "2026-10-10T12:00:00+03:00",
+      "end": "2026-10-10T13:30:00+03:00",
+      "all_day": false,
+      "organizer": "anna@example.com",
+      "rooms": {
+        "room@example.com": {
+          "match": "attendee",
+          "status": "ACCEPTED"
+        }
+      },
+      "people_invited": 3,
+      "people_expected": 3,
+      "people_accepted": 2,
+      "has_group_attendees": false,
+      "source_user": "anna@example.com",
+      "source_href": "https://caldav.yandex.ru/demo.ics",
+      "organizer_copy": true,
+      "copy_conflict": false
+    }
+  ]
+}

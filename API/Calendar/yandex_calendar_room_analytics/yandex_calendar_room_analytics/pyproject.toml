@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yandex-room-analytics"
+version = "0.8.0"
+description = "Read-only room booking analytics using Yandex 360 Calendar API"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+  "requests>=2.32,<3", "tzdata>=2025.1"
+]
+
+[project.optional-dependencies]
+test = ["pytest>=8,<10"]
+
+[project.scripts]
+room-analytics = "room_analytics.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["room_analytics*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
